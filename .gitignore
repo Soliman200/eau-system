@@ -1,0 +1,10 @@
+
+# Android build artefacts
+android/.pw
+android/base.apk
+android/aligned.apk
+android/compiled.zip
+android/classes/
+android/dexout/
+android/gen/
+android/assets/
